@@ -1,0 +1,2 @@
+# This project depends on hardware-specific driver modules from the robot car kit.
+# There is no standalone pip-only environment for the current code.
